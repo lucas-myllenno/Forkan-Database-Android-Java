@@ -1,39 +1,31 @@
-# Forkan Remoto (App Android)
+# Forkan Remoto
 
-* O Forkan é um jogo da forca onde o jogador escolhe um tema para tentar descobrir a palavra sorteada em um tempo estimado, 
-somando pontos que podem ser vistos no painel de recordes por categorias.
-* Android 4.2.2
-* Play Store: https://play.google.com/store/apps/details?id=com.myllenno.lucas.forkanedu
+Versão remota do jogo da forca para Android. As categorias e palavras são carregadas de um banco de dados por scripts PHP acessados pela aplicação.
 
-# Importante
+- Linguagem Android: Java;
+- Linguagem do servidor: PHP;
+- Banco de dados: MySQL;
+- Plataforma: Android;
+- Versão antiga: Android 4.2.2;
+- ID do aplicativo: `com.myllenno.lucas.forkan`.
 
-* Para jogar essa versão do Forkan é necessário estar conectado a internet, para que a leitura das palavras no banco de dados 
-possa ser realizado.
-* Basta importar o projeto para o Android Studio e editar as informações do servidor nos scripts que se encontram
-na pasta "[scripts connection (PHP)](https://github.com/lucasmlima08/Forkan-Remoto/tree/master/scripts%20connection%20(PHP))"
-e incluir dentro do servidor de arquivos. Em seguida importar o arquivo "fkn.sql" que se encontra na pasta 
-"[banco de dados](https://github.com/lucasmlima08/Forkan-Remoto/tree/master/banco%20de%20dados)" para o seu banco de dados.
-* A versão offline se encontra aqui: https://github.com/lucasmlima08/Forkanedu.
+É necessário acesso à internet e a um servidor configurado para utilizar esta versão.
 
-# Imagens
+## Configuração
 
-> Tela de menu:
+1. Importe `banco de dados/fkn.sql` em um banco MySQL.
+2. Configure a conexão nos arquivos dentro de `scripts connection (PHP)`.
+3. Publique os scripts PHP em um servidor web.
+4. Atualize as URLs HTTP utilizadas pelas classes Java do aplicativo.
+5. Abra o projeto no Android Studio e execute em um aparelho ou emulador.
 
-<img src="https://github.com/lucasmlima08/Forkan-Remoto/blob/master/img_menu.png" width="200" />
+Os scripts e o aplicativo utilizam APIs antigas de PHP e HTTP. Ao executar em uma infraestrutura atual, pode ser necessário atualizar o código para versões modernas de PHP, MySQL e uma biblioteca HTTP mantida.
 
-> Tela de escolha de categorias:
+## Imagens
 
-<img src="https://github.com/lucasmlima08/Forkan-Remoto/blob/master/img_categorias.png" width="200" />
-
-> Tela do jogo:
-
-<img src="https://github.com/lucasmlima08/Forkan-Remoto/blob/master/img_jogo.png" width="200" />
-<img src="https://github.com/lucasmlima08/Forkan-Remoto/blob/master/img_jogo2.png" width="200" />
-
-> Acertou:
-
-<img src="https://github.com/lucasmlima08/Forkan-Remoto/blob/master/img_acertou.png" width="200" />
-
-> Errou:
-
-<img src="https://github.com/lucasmlima08/Forkan-Remoto/blob/master/img_errou.png" width="200" />
+<img src="img_menu.png" width="200" />
+<img src="img_categorias.png" width="200" />
+<img src="img_jogo.png" width="200" />
+<img src="img_jogo2.png" width="200" />
+<img src="img_acertou.png" width="200" />
+<img src="img_errou.png" width="200" />
